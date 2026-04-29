@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.sqlite3
+.ctf_solver/
+.env
+.venv/
+venv/

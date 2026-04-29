@@ -1,0 +1,2 @@
+This is a demo CTF challenge folder.
+Hint: one file is base64 encoded.
